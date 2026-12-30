@@ -1,0 +1,29 @@
+---
+title: "Publications"
+page-layout: full
+format:
+  html:
+    toc: false
+---
+
+<style>
+#title-block-header { display: none; }
+.publications-page { max-width: 1050px; margin: auto; padding: 65px 28px 110px; color: #273B36; }
+.publications-page h1 { color: #173F35; font-size: clamp(3rem, 6vw, 5rem); margin: 0 0 50px; }
+.publications-year { color: #547A67; font-weight: 750; font-size: 1.25rem; border-bottom: 1px solid #CBD9CF; padding-bottom: 12px; margin-bottom: 25px; }
+.publication-entry { border-left: 4px solid #789989; padding: 6px 0 6px 24px; line-height: 1.8; font-size: 1.1rem; }
+.publication-entry a { font-weight: 700; }
+@media(max-width: 700px) { .publications-page { padding: 35px 20px 80px; } }
+</style>
+
+::: {.publications-page}
+# Publications
+
+<div class="publications-year">2026</div>
+
+::: {.publication-entry}
+Claiborne, C., & Lyu, Z. (2026). Meta-CD: A metagenomic sequencing coverage and depth calculator for target species. *Microbiology Resource Announcements, 15*(10).
+
+[https://doi.org/10.1128/mra.00811-26](https://doi.org/10.1128/mra.00811-26)
+:::
+:::

@@ -1,0 +1,49 @@
+---
+title: "About Me"
+page-layout: full
+title-block-banner: false
+---
+
+::: {.about-hero}
+<p class="eyebrow">THE PERSON BEHIND THE RESEARCH</p>
+<h1>Curiosity across disciplines.</h1>
+<p class="about-lede">I'm Callie Claiborne, a Bioinformatics PhD candidate whose work connects computational biology, experimental microbiology, and biotechnology.</p>
+:::
+
+::: {.about-content}
+::: {.about-main}
+## My scientific journey
+
+My path into bioinformatics began in plant and soil sciences at North Carolina State University. That foundation introduced me to the complexity of biological systems and the many ways microorganisms influence their environments.
+
+After completing my undergraduate degree, I worked as an Associate Scientist at AgBiome, contributing to microbial-based nematicide discovery. My work included microbial screening, assay development and optimization, maintaining biological cultures, and collaborating across research disciplines. I later joined BASF, supporting greenhouse studies of plant–nematode interactions.
+
+These experiences continue to shape how I approach research. I value careful experimental design, reproducibility, and connecting analytical findings to biological questions.
+
+Today, my doctoral research at NC State focuses on microbial communities and metabolism, particularly the gut microbiome. I combine genome-resolved metagenomics, functional analysis, Python, R, and high-performance computing with my background in classical microbiology and laboratory methods.
+
+## My approach to science
+
+Computational methods can reveal patterns and generate hypotheses. Experimental microbiology helps investigate the mechanisms behind them. I am especially interested in research that brings these perspectives together, using data to inform experiments and biological knowledge to guide analysis.
+
+::: {.about-callout}
+**What I bring to a team**
+
+- Computational bioinformatics and reproducible analytical workflows
+- Microbial cultivation, assay development, and experimental troubleshooting
+- Industry biotechnology R&D and interdisciplinary collaboration
+- Scientific communication, mentoring, and teaching
+:::
+
+## Beyond the lab
+
+Outside of research, I enjoy reading, traveling, crafting, and sewing. I like exploring new places, learning through books, and making things with my hands. Creative projects offer another opportunity to learn new skills and work through a process from idea to finished product.
+
+<div class="interest-row"><span>Reading</span><span>Traveling</span><span>Crafting</span><span>Sewing</span></div>
+
+<div class="about-actions"><a class="button primary" href="experience.qmd">Explore my experience →</a><a class="button secondary" href="portfolio.qmd">View projects</a></div>
+:::
+::: {.about-aside}
+<div class="about-aside-card"><p class="eyebrow">AT A GLANCE</p><h3>Across lab and code.</h3><div class="aside-fact"><strong>Current focus</strong><span>Gut microbiome &amp; microbial metabolism</span></div><div class="aside-fact"><strong>Education</strong><span>Bioinformatics PhD · Plant and Soil Sciences B.S.</span></div><div class="aside-fact"><strong>Industry experience</strong><span>AgBiome · BASF</span></div><div class="aside-fact"><strong>Approaches</strong><span>Metagenomics · Python · R · Experimental microbiology</span></div></div>
+:::
+:::

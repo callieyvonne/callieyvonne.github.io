@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Callie Claiborne"
+  navbar:
+    background: "#173F35"
+    foreground: "#F7F5ED"
+    left:
+      - text: Home
+        href: index.qmd
+      - text: About
+        href: about.qmd
+      - text: Research
+        href: research.qmd
+      - text: Portfolio
+        href: portfolio.qmd
+      - text: Experience
+        href: experience.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: CV & Contact
+        href: cv.qmd
+  page-footer:
+    center: "© Callie Claiborne"
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    smooth-scroll: true
