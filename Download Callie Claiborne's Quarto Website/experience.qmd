@@ -1,0 +1,152 @@
+---
+title: "Experience"
+page-layout: full
+title-block-banner: false
+---
+
+<style>
+#title-block-header {
+  display: none;
+}
+</style>
+
+::: {.experience-page}
+
+::: {.experience-heading}
+# Experience
+
+I am a Bioinformatics PhD candidate at North Carolina State University with experience in computational biology, experimental microbiology, and agricultural biotechnology research. My work includes metagenomic analysis, microbial cultivation, assay development, and biological research in academic and industry settings.
+
+[Technical skills](#technical-skills){.exp-link} · [Professional experience](#professional-experience){.exp-link} · [Education](#education-and-training){.exp-link}
+:::
+
+## Technical skills {#technical-skills}
+
+::: {.skills-grid}
+::: {.skill-group}
+### Programming and computing
+- **Languages:** Python, R, Bash, HTML
+- **Development and version control:** RStudio, Git, GitHub
+- **High-performance computing:** SLURM, LSF
+- **Remote computing and file transfer:** MobaXterm, WinSCP, Globus
+:::
+::: {.skill-group}
+### Bioinformatics and genomics
+- **Read quality control:** FastQC, fastp
+- **Alignment and mapping:** BLAST, Bowtie2
+- **Microbiome profiling:** MetaPhlAn, HUMAnN
+- **Other software:** IGV, CLC Genomics
+- **Methods:** Genome-resolved metagenomics, comparative genomics, gene annotation, metabolic pathway analysis, microbial community profiling
+:::
+::: {.skill-group}
+### Statistics and visualization
+- **R:** tidyverse, ggplot2
+- **Python:** matplotlib
+- **Other tools:** JMP, Microsoft Excel (pivot tables and advanced functions)
+- **Methods:** Data processing, statistical analysis, scientific visualization, experimental data interpretation
+:::
+::: {.skill-group}
+### Laboratory and experimental methods
+- Aseptic technique; aerobic and anaerobic microbial cultivation
+- PCR, DNA extraction, ligation, sequencing library preparation and quality control
+- Microbial screening, assay development and optimization
+- Nematode cultivation and inoculation; plant propagation and greenhouse experiments
+:::
+::: {.skill-group}
+### General research software
+- Microsoft Office Suite, Google Workspace
+- Research documentation, SOP-based workflows, scientific presentations and manuscript preparation
+:::
+:::
+
+## Professional experience {#professional-experience}
+
+::: {.role}
+<div class="role-top"><div><h3>Graduate Student Researcher, Bioinformatics</h3><p class="role-org">North Carolina State University · Zhe Lyu Lab</p></div><span class="role-date">Aug 2024 – Present</span></div>
+- Develop reproducible Python, R, and HPC workflows for genome-resolved metagenomics, microbial community profiling, gene annotation, and metabolic pathway analysis.
+- Investigate hydrogen sulfide-producing microorganisms and sulfur metabolism in human gut microbiomes.
+- Analyze wastewater metagenomes to study antimicrobial resistance and microbial community composition.
+- Examine alternative methanogenic pathways using comparative genomic and metabolic analyses.
+- Perform DNA extraction, sequencing library preparation, quality control, microbial cultivation, and assay development.
+- Developed **Meta-CD**, a browser-based metagenomic sequencing coverage and depth calculator, including implementation, testing, validation, documentation, and manuscript preparation.
+:::
+
+::: {.role}
+<div class="role-top"><div><h3>Greenhouse Associate, Nematology</h3><p class="role-org">BASF · Research Triangle Park, NC</p></div><span class="role-date">Feb – Aug 2024</span></div>
+- Managed greenhouse and growth chamber operations supporting plant–nematode interaction studies.
+- Designed and conducted seed-trait trials evaluating genetically modified soybean lines.
+- Collaborated with plant pathologists and physiologists on experimental approaches.
+:::
+
+::: {.role}
+<div class="role-top"><div><h3>Associate Scientist, Nematology</h3><p class="role-org">AgBiome · Research Triangle Park, NC</p></div><span class="role-date">Jun 2021 – Dec 2023</span></div>
+- Led microbial screening and nematicide discovery assays for biological control research.
+- Maintained nematode cultures and supported laboratory operations.
+- Investigated microbial secondary metabolites and biosynthetic gene clusters associated with nematicidal activity.
+- Troubleshot assay variability and optimized experimental conditions.
+- Presented research findings to interdisciplinary teams and at professional conferences.
+:::
+
+### Earlier appointments
+
+- **Student Research Assistant, Nematology**, North Carolina State University (2020–2021)
+- **NC Cooperative Extension Intern**, North Carolina Cooperative Extension, Sanford, NC (2019)
+- **Trademark Intern**, North Carolina State University (2018–2019)
+
+## Teaching, mentorship, and leadership
+
+::: {.role}
+<div class="role-top"><div><h3>Teaching Assistant, BIO 181: Introductory Biology</h3><p class="role-org">North Carolina State University</p></div><span class="role-date">Aug – Dec 2026</span></div>
+- Led weekly laboratory sections and supported instruction for approximately 100 undergraduate students.
+- Managed grading, exam proctoring, and student learning support.
+:::
+
+- **Undergraduate Research Mentor**, Lyu Lab (May 2025–Present): Mentor students in microbiology and bioinformatics research.
+- **Lab Data Officer**, Lyu Lab (Jun 2025–Present): Support laboratory data organization and management.
+- **Bioinformatics Graduate Student Association Officer**, NC State (Aug 2025–Present).
+- **Research Department Meeting Organizer and Leader**, AgBiome (Jul 2023).
+- **Philanthropy Committee Chairperson**, AgBiome (Mar 2023).
+- **College of Agriculture and Life Sciences Ambassador**, NC State (2019–2021).
+
+## Selected scientific contributions
+
+::: {.contribution}
+### Scientific software development
+Developed **Meta-CD**, a browser-based calculator for estimating sequencing coverage and depth for target species in metagenomic studies. Contributions included software development, calculation implementation, testing, validation, documentation, and manuscript preparation.
+
+**Publication:** Claiborne C, Lyu Z. *Meta-CD: a metagenomic sequencing coverage and depth calculator for target species.* Microbiology Resource Announcements. 2026;15(10). [DOI: 10.1128/mra.00811-26](https://doi.org/10.1128/mra.00811-26).
+:::
+
+::: {.contribution}
+### Microbiome research
+Conduct research on gut microbial hydrogen sulfide production, wastewater microbial communities and antimicrobial resistance, and microbial metabolic pathways. Responsibilities include study design, bioinformatics workflows, analysis, interpretation, and research communication.
+:::
+
+::: {.contribution}
+### Scientific communication
+Presented research at the Society of Nematologists, Organization of Nematologists of Tropical America, NC State Genetics & Bioinformatics Symposium, and Old Herborn University Seminar.
+:::
+
+## Education and training {#education-and-training}
+
+- **PhD in Bioinformatics**, North Carolina State University (Aug 2024–Present)
+- **BS in Plant and Soil Sciences**, North Carolina State University (Aug 2017–May 2021)
+- **Old Herborn University Summer School**, *Microbiome & Bowel Disorders*, Germany (Jul 2026)
+- **Study Abroad**, Adam Mickiewicz University, Poznań, Poland (Aug–Dec 2019)
+
+## Selected honors
+
+- **2026:** Best Poster Award, NC State Plant & Microbial Biology Symposium
+- **2026:** Training Program Travel Award, Old Herborn University Summer School
+- **2025:** Chimera Presentation Award, Best Junior Scientist Presenter, NC State
+- **2024–2025:** NIEHS T32 Environmental Bioinformatics Training Fellowship
+- **2023:** Career development promotion, AgBiome
+
+## Outreach and service
+
+- Prospective student outreach and recruitment (2025–Present)
+- North Carolina Youth Institute mentor (2026)
+- North Carolina Cooperative Extension Youth Horticulture Camp volunteer (2025)
+- High Falls Fiddler’s Convention volunteer (2022–Present)
+
+:::

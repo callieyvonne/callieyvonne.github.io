@@ -1,0 +1,86 @@
+---
+title: "Research"
+page-layout: full
+format:
+  html:
+    toc: false
+---
+
+<style>
+#title-block-header { display: none; }
+</style>
+
+::: {.research-page}
+::: {.research-intro}
+<p class="research-kicker">RESEARCH INTERESTS & APPROACH</p>
+# Research
+
+I study microbial metabolism and microbiome function using computational biology and experimental microbiology. As a Bioinformatics PhD candidate in the Zhe Lyu Lab at North Carolina State University, I am interested in understanding how microbial identity, metabolic capabilities, and environmental conditions influence microbial communities and their interactions with hosts.
+
+My training in classical microbiology and agricultural biotechnology informs how I interpret sequencing-based observations and develop experimentally grounded research questions.
+:::
+
+## Primary research focus
+
+::: {.research-focus}
+### Gut microbiome and microbial sulfur metabolism
+
+My doctoral research focuses on microbial hydrogen sulfide (H₂S) production in the gastrointestinal microbiome. I am interested in the organisms and metabolic pathways that contribute to sulfur transformations and how these processes may relate to gut microbial ecology and host health.
+
+I approach these questions by integrating microbiome bioinformatics with microbial physiology and cultivation-based research. This work is ongoing; unpublished findings, specific experimental designs, and preliminary results are not presented here.
+:::
+
+## Research areas
+
+::: {.research-grid}
+::: {.research-card}
+### Microbial metabolism and physiology
+
+Understanding how microorganisms use available substrates, regulate metabolic pathways, and respond to environmental conditions. My interests include sulfur metabolism, anaerobic microbial physiology, and metabolic diversity.
+:::
+
+::: {.research-card}
+### Microbiome bioinformatics
+
+Using metagenomic sequencing and comparative genomic approaches to characterize microbial communities and their functional potential. My work involves microbial community profiling, gene annotation, and metabolic pathway interpretation.
+:::
+
+::: {.research-card}
+### Environmental microbiomes
+
+Applying microbial community analysis to environmental samples, including wastewater, with interests in antimicrobial resistance and microbial ecosystem function.
+:::
+
+::: {.research-card}
+### Experimental and computational integration
+
+Connecting sequence-based hypotheses with laboratory microbiology through cultivation, assay development, and quantitative analysis. I value approaches that account for both genomic potential and experimentally observable microbial behavior.
+:::
+:::
+
+## Research approaches
+
+My research draws on complementary methods rather than treating computational and laboratory work as separate activities.
+
+::: {.research-methods}
+**Computational methods**
+
+- Genome-resolved metagenomics and comparative genomics
+- Microbial community and functional pathway analysis
+- Reproducible analysis workflows using Python, R, and high-performance computing
+- Statistical analysis and scientific visualization
+
+**Experimental methods**
+
+- Aerobic and anaerobic microbial cultivation
+- DNA extraction, sequencing library preparation, and quality control
+- Microbial assay development and optimization
+- Interpretation of laboratory measurements alongside computational analyses
+:::
+
+## Research direction
+
+My long-term research goal is to investigate how microbial metabolism influences human health and disease. I aim to combine experimental microbiology, bioinformatics, and multi-omic approaches to develop mechanistic understanding of microbial systems.
+
+For completed work, scientific software, and selected presentations, see my [Portfolio](portfolio.qmd). For professional appointments and detailed technical skills, see [Experience](experience.qmd).
+:::
